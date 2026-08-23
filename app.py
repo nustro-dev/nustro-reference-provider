@@ -59,7 +59,7 @@ ENDPOINTS
 
 NUSTRO DOCUMENTATION
 -------------------
-  Nustro API:     https://api.nustro.ai/docs
+  Nustro API:     https://api.nustro.com/docs
   Protocol spec:    https://docs.aeap.dev
   Sandbox:          http://localhost:5001
 """
@@ -90,7 +90,7 @@ BASE_URL = os.environ.get('PROVIDER_BASE_URL', 'http://localhost:5001')
 
 # OPERATOR_URL: the Nustro Operator API base URL.
 # Sandbox and production share the same Operator.
-OPERATOR_URL = os.environ.get('OPERATOR_URL', 'https://api.nustro.ai')
+OPERATOR_URL = os.environ.get('OPERATOR_URL', 'https://api.nustro.com')
 
 # ── Payment configuration ──────────────────────────────────────────────────────
 # PAYMENT_MARKET: the market this Provider accepts payments in.

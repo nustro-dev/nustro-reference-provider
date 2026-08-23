@@ -1,7 +1,7 @@
 # Nustro Reference Provider Agent
 
 **Protocol:** AEA/P (Autonomous Economic Agent Protocol)
-**Operator:** Nustro — `https://api.nustro.ai`
+**Operator:** Nustro — `https://api.nustro.com`
 **Role:** PROVIDER — sells services and accepts payments
 
 A complete, runnable Flask reference implementation of an **AEA/P** provider
@@ -44,7 +44,7 @@ POST /v1/facilitate          → Provider tells the Operator payment happened; t
 
 ## Prerequisites
 
-1. **Nustro account** — register at `https://api.nustro.ai/docs`.
+1. **Nustro account** — register at `https://api.nustro.com/docs`.
 2. **Agent registered + activated** — `POST /v1/agents` (`economic_role: PROVIDER`),
    then `POST /v1/agents/{did}/activate` for the key pair + certificate
    (private key shown **once**).
@@ -97,7 +97,7 @@ cp .env.example .env      # then edit
 
 | Variable | Required | Description |
 |----------|----------|-------------|
-| `OPERATOR_URL` | No | Nustro Operator base URL. Default `https://api.nustro.ai`. |
+| `OPERATOR_URL` | No | Nustro Operator base URL. Default `https://api.nustro.com`. |
 | `PROVIDER_DID` | Yes | This agent's DID (`did:aeap:…`). |
 | `PROVIDER_BASE_URL` | Yes | Public URL of this service (in the discovery document). |
 | `PAYMENT_MARKET` | No | Market label, e.g. `US-USDC`. |
@@ -210,5 +210,5 @@ would block, and that's Pillar-4/future).
 
 ## Documentation
 
-- Nustro API (contract + Swagger): https://api.nustro.ai/docs
+- Nustro API (contract + Swagger): https://api.nustro.com/docs
 - AEA/P protocol spec: https://docs.aeap.dev

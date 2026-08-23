@@ -16,7 +16,7 @@ Usage:
       agent_did='did:aeap:...',
       private_key_path='/path/to/private_key.pem',
       certificate_path='/path/to/certificate.jwt',
-      operator_url='https://api.nustro.ai'
+      operator_url='https://api.nustro.com'
   )
 
   # Phase 1 — verify a counterparty before calling
@@ -46,7 +46,7 @@ from cryptography.exceptions import InvalidSignature
 
 
 # Operator base URL. Defaults to Nustro; override per-operator.
-OPERATOR_URL = os.environ.get('OPERATOR_URL', 'https://api.nustro.ai')
+OPERATOR_URL = os.environ.get('OPERATOR_URL', 'https://api.nustro.com')
 TIMESTAMP_WINDOW_SECONDS = 30
 STATUS_CACHE_TTL = 30  # seconds
 
@@ -330,7 +330,7 @@ class AEAPClient:
                     'AEAP-Certificate, AEAP-Proof, and '
                     'AEAP-Timestamp headers required'
                 ),
-                'enrollment_url': 'https://api.nustro.ai/v1/enroll',
+                'enrollment_url': 'https://api.nustro.com/v1/enroll',
             }
 
         # Verify certificate
