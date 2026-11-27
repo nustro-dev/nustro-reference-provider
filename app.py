@@ -630,10 +630,10 @@ def _facilitate(consumer_did: str, tx_hash: str, network: str) -> dict:
     # Operator Ref v1.2 §4.5). Sign over the exact body bytes we send.
     path = '/v1/facilitate'
     body = json.dumps({
-        'provider_did': PROVIDER_DID,
-        'consumer_did': consumer_did,
-        'tx_hash':      tx_hash,
-        'network':      network,
+        'seller_did': PROVIDER_DID,     # wire names: seller_did / buyer_did (v0.3.2)
+        'buyer_did':  consumer_did,
+        'tx_hash':    tx_hash,
+        'network':    network,
     }).encode('utf-8')
     headers = client.operator_request_headers('POST', path, body=body)
     headers['Content-Type'] = 'application/json'
