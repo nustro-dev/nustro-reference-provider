@@ -292,8 +292,9 @@ def _get_payment_address(consumer_did: str = None, amount_whole=None) -> dict | 
         try:
             # Only include amount when we have one — requests drops None params,
             # and the proof digest must cover exactly the params sent on the wire.
+            # payment-address uses buyer_did / seller_did on the wire.
             params = {'market': market, 'network': network,
-                      'consumer_did': consumer_did, 'provider_did': provider_did}
+                      'buyer_did': consumer_did, 'seller_did': provider_did}
             if amount_whole is not None:
                 params['amount'] = str(amount_whole)
             headers = client.operator_request_headers('GET', '/v1/payment-address', params=params)
