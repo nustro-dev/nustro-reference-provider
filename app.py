@@ -465,7 +465,7 @@ def research_payment_required():
                 'type':              'blockchain',
                 'network':           PAYMENT_NETWORK,
                 'chain_id':          payment_addr.get('chain_id'),
-                'contract':          payment_addr.get('contract'),
+                'contract':          payment_addr.get('settlement_contract'),  # renamed (v0.3.2)
                 'token':             payment_addr.get('token'),
                 'decimals':          payment_addr.get('decimals', 6),
                 'amount':            str(SERVICE_PRICE),
